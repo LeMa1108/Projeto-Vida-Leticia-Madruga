@@ -37,7 +37,7 @@ function calculaTempo(tempoObjetivo) {
     return (dias + " dias " + horas + " horas " + minutos + " minutos "
         + segundos + " segundos ");
         }else{
-            return "Przaov finalizado!";
+            return "Prazo finalizado!";
         }
 }
 
